@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EKSkin &middot; Repositorio de addons para Kodi</title>
+<link rel="icon" type="image/png" href="skin.ekskin/resources/icon.png">
 <style>
 * { box-sizing:border-box; }
 body { margin:0; padding:0 16px 32px; min-height:100vh; font-size:14px;
@@ -39,6 +40,12 @@ code, .mono { background:var(--code-bg); border:1px solid var(--code-bc); paddin
               font-family:"Courier New",monospace; border-radius:var(--rad-code,0); }
 .note { background:var(--nota-bg); border:1px solid var(--nota-bc); padding:8px 10px;
         margin:10px 0; border-radius:var(--rad-code,0); }
+.video-cabecera { display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+                  margin:22px 0 8px; padding-bottom:3px; border-bottom:1px solid var(--linea); }
+.video-cabecera h2 { margin:0; padding:0; border:0; }
+.video-cabecera a { font-size:12px; white-space:nowrap; }
+.video iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px;
+                background:#000; border:1px solid var(--linea); border-radius:var(--rad-code,0); }
 .botones { display:flex; gap:10px; justify-content:center; margin:18px 0 6px; flex-wrap:wrap; }
 .boton { display:inline-block; text-align:center; text-decoration:none; cursor:pointer;
          font:inherit; font-weight:bold; color:var(--b-color); min-width:140px; padding:8px 18px; }
@@ -327,10 +334,22 @@ actualizaciones</strong>.</p>
      cache; si addons.xml.md5 no sale aqui, el repositorio "no se puede conectar" hasta reiniciar Kodi. -->
 <small>Índice del repositorio: <a href="addons.xml">addons.xml</a> &middot; <a href="addons.xml.md5">addons.xml.md5</a></small>
 
+<h2>Web y redes</h2>
 <div class="botones">
 <a class="boton" href="https://espatv.github.io/">Web</a>
 <a class="boton" href="https://t.me/espadaily">Telegram</a>
 </div>
+
+<section class="video" aria-labelledby="video-titulo">
+<div class="video-cabecera">
+<h2 id="video-titulo">EKSkin en vídeo</h2>
+<a href="https://www.youtube.com/watch?v=HELVxLjt_Vo">Ver en YouTube</a>
+</div>
+<iframe src="https://www.youtube-nocookie.com/embed/HELVxLjt_Vo" title="Vídeo de EKSkin en YouTube"
+        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</section>
+
 <div class="bar">EKSkin 1.0.0 &middot; SHA-256: 57ae29bc0aee8c10b0c63e582ae10720b5ca4dd688bade1a4b69264b59916917</div>
 
 </div>
